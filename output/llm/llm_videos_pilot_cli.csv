@@ -1,0 +1,31 @@
+﻿id,party,actor_name,period,date,ocr_available,status,n_P,n_N,n_D,has_P,has_N,has_D,unclassified,n_review,unsure,asr_problem,dup_pairs,problems,model,prompt_sha
+TgUJt_xPY0w,국민의힘,국민의힘TV,1,2022-02-14,0,ok,1,0,0,1,0,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+7tSLVftkkp4,정의당,심상정,1,2022-03-03,0,ok,7,1,0,1,1,0,0,2,0,0,0,,claude-opus-5-5,abf4d1004d08
+MY7R4G7baUE,국민의힘,국민의힘TV,2,2022-05-19,0,ok,1,0,0,1,0,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+-I97WcSxKSA,더불어민주당,민주당티비 [더불어민주당],2,2022-05-25,0,ok,2,0,0,1,0,0,0,2,0,0,0,,claude-opus-5-5,abf4d1004d08
+HVmPsRpnsdo,개혁신당,개혁신당,3,2024-03-05,0,ok,6,0,0,1,0,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+wguu6jUACsk,개혁신당,개혁신당,3,2024-03-16,0,ok,6,0,0,1,0,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+uK5JroOZugc,개혁신당,개혁신당,3,2024-03-19,0,ok,9,0,0,1,0,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+Kfh_BMvopEI,더불어민주당,민주당티비 [더불어민주당],3,2024-03-19,0,ok,4,1,0,1,1,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+uL3Du_u8Rcw,정의당,정의당 TV,3,2024-03-19,0,ok,1,2,0,1,1,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+b3bWt4SyTQ4,정의당,정의당 TV,3,2024-03-24,0,ok,1,0,0,1,0,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+d1gtjtI8qAw,국민의힘,국민의힘TV,3,2024-03-26,0,ok,2,0,1,1,0,1,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+AVzVxu9Wddc,정의당,정의당 TV,3,2024-03-29,0,ok,3,0,0,1,0,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+g14tEHdDg8M,더불어민주당,이재명,4,2025-04-16,0,ok,1,0,0,1,0,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+FJPWA8Ell6I,국민의힘,김문수,4,2025-04-18,0,ok,4,0,1,1,0,1,0,2,0,0,0,,claude-opus-5-5,abf4d1004d08
+6QZEZscsbL8,조국혁신당,불싸조TV,4,2025-04-24,0,ok,0,2,1,0,1,1,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+2rGOdUE69Gk,개혁신당,이준석,4,2025-05-12,0,ok,1,3,0,1,1,0,0,3,1,0,0,,claude-opus-5-5,abf4d1004d08
+rWTPTsf2Ld4,정의당,정의당 TV,4,2025-05-20,0,ok,1,2,0,1,1,0,0,1,1,0,0,,claude-opus-5-5,abf4d1004d08
+9GgAFWQTgIo,더불어민주당,이재명,4,2025-05-22,0,ok,1,1,0,1,1,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+Hyo1UFlVbaU,개혁신당,이준석,4,2025-05-30,1,ok,1,1,0,1,1,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+1HIkQa-AgoI,조국혁신당,불싸조TV,4,2025-06-01,1,ok,3,0,0,1,0,0,0,2,1,1,0,,claude-opus-5-5,abf4d1004d08
+OKE7u1W91F8,더불어민주당,민주당티비 [더불어민주당],5,2026-04-13,0,ok,1,0,0,1,0,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+fjoo95Saws4,개혁신당,개혁신당,5,2026-04-27,0,ok,6,0,0,1,0,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+HFZhKU5INcg,국민의힘,국민의힘TV,5,2026-04-28,0,ok,0,2,0,0,1,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+18t_leWdxIE,정의당,정의당 TV,5,2026-04-28,0,ok,5,0,0,1,0,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+fMKjOpjP9uw,조국혁신당,불싸조TV,5,2026-05-11,0,ok,1,0,0,1,0,0,0,1,1,0,0,,claude-opus-5-5,abf4d1004d08
+rvoKNP1_rNs,정의당,정의당 TV,5,2026-05-13,0,ok,1,0,0,1,0,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+zFc_9hlrNpg,조국혁신당,불싸조TV,5,2026-05-21,0,ok,4,1,1,1,1,1,0,2,0,0,0,,claude-opus-5-5,abf4d1004d08
+TThy0bpyKDg,더불어민주당,민주당티비 [더불어민주당],5,2026-05-26,1,ok,2,0,0,1,0,0,0,1,0,0,0,,claude-opus-5-5,abf4d1004d08
+s20aZliLXfA,정의당,정의당 TV,1,2022-01-09,0,ok,1,0,0,1,0,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08
+H-HKEgWwl5U,국민의힘,윤석열,1,2022-02-04,0,ok,3,0,0,1,0,0,0,0,0,0,0,,claude-opus-5-5,abf4d1004d08

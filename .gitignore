@@ -1,0 +1,15 @@
+# 압축본은 원본 CSV와 중복 (드라이브 공유용)
+*.zip
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.env
+.claude/settings.local.json
+~$*
+desktop.ini
+
+# 격리 점검 원본은 계정 이메일·org id가 있어 PC에만 둠. 가린 사본(_redacted)만 커밋
+output/llm/isolation_check_*.json
+!output/llm/isolation_check_*_redacted.json

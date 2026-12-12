@@ -1,0 +1,63 @@
+Á¤º¸: Á¦°øµÈ ÆÐÅÏ¿¡ ÇØ´çµÇ´Â ÆÄÀÏÀ» Ã£Áö ¸øÇß½À´Ï´Ù.
+C:\Users\user\.venvs\shorts-ocr\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-OCRv5_mobile_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\user\.paddlex\official_models\PP-OCRv5_mobile_det`.[0m
+[32mCreating model: ('korean_PP-OCRv5_mobile_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\user\.paddlex\official_models\korean_PP-OCRv5_mobile_rec`.[0m
+-037NLTIrb8: 30 frames, 4 lines
+-27HhcdMI5k: 14 frames, 32 lines
+-8-YtYoxfLs: 13 frames, 9 lines
+-Ca9nAFmzmM: 7 frames, 5 lines
+-d3ve0wPw_s: 6 frames, 7 lines
+-eof9fZDW88: 52 frames, 55 lines
+-HO5YN_xCsw: 6 frames, 10 lines
+-Z_66JIPD4w: 20 frames, 45 lines
+0avnpV8g5Bs: 43 frames, 48 lines
+1HIkQa-AgoI: 50 frames, 51 lines
+2Jyav4Lbdd4: 67 frames, 55 lines
+Á¤º¸: Á¦°øµÈ ÆÐÅÏ¿¡ ÇØ´çµÇ´Â ÆÄÀÏÀ» Ã£Áö ¸øÇß½À´Ï´Ù.
+C:\Users\user\.venvs\shorts-ocr\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-OCRv5_mobile_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\user\.paddlex\official_models\PP-OCRv5_mobile_det`.[0m
+[32mCreating model: ('korean_PP-OCRv5_mobile_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\user\.paddlex\official_models\korean_PP-OCRv5_mobile_rec`.[0m
+4o_s1u6CChk: 64 frames, 166 lines
+6rSy8l7PrhM: 40 frames, 18 lines
+6Y5dvtTNDFg: 18 frames, 2 lines
+78OCyQr9NFg: 45 frames, 28 lines
+8cgEInAzozM: 40 frames, 44 lines
+8pbkEKUp7Qw: 76 frames, 2 lines
+8Uj_ixgAxTo: 58 frames, 0 lines
+am2VO_ulmyc: 37 frames, 29 lines
+D_5lF9JlO9c: 90 frames, 78 lines
+E_e6uBGx8f8: 43 frames, 144 lines
+etHpzfTWQco: 58 frames, 31 lines
+EzjgRSk5qU8: 40 frames, 35 lines
+fFdkejunQRw: 72 frames, 26 lines
+GQvUa-6vkH4: 40 frames, 127 lines
+j3guZT2zHZQ: 54 frames, 147 lines
+LEeZen81q00: 63 frames, 173 lines
+lM3-BxqZ7gI: 72 frames, 240 lines
+LXkt9fVbECY: 51 frames, 49 lines
+m-ZYrhnRNrk: 37 frames, 34 lines
+mgI9pwbfyAA: 59 frames, 198 lines
+nYRoYR26sf8: 41 frames, 145 lines
+ONFuMac_FLo: 75 frames, 88 lines
+OtpRFAVCTPY: 70 frames, 49 lines
+ovkLEJB9W4s: 41 frames, 36 lines
+PfXZynUflQo: 51 frames, 196 lines
+rABolAtiFKk: 44 frames, 24 lines
+RgDc-rhRywg: 90 frames, 76 lines
+TDWArWpw5qA: 36 frames, 44 lines
+tFPc6pbAJ0E: 57 frames, 7 lines
+UHJKzP_8pUQ: 49 frames, 66 lines
+uiOQIo550pQ: 52 frames, 82 lines
+UJTnvidf9d8: 40 frames, 37 lines
+XfgCgW2gbH4: 38 frames, 46 lines
+yG9GC8JjXV4: 37 frames, 30 lines
+YSnF4GrL8ak: 52 frames, 171 lines
+YwoySHu42KE: 60 frames, 55 lines
+XWzIhM-Tfe0: 14 frames, 6 lines
+yKJFulnZDYo: 13 frames, 0 lines

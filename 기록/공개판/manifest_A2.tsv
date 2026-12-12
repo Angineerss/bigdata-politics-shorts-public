@@ -1,0 +1,377 @@
+path	status	note
+.claude/settings.json	포함	
+.claude/skills/drive/SKILL.md	포함	
+.claude/skills/github/SKILL.md	포함	
+.gitignore	포함	
+CLAUDE.md	포함	
+R/01_build_corpus.R	포함	
+R/02_volume_periods.R	포함	
+R/03_volume_sensitivity.R	포함	
+R/04_tfidf_period1_split.R	포함	
+R/05_tokenize.R	포함	
+R/06_top_words_by_period.R	포함	
+R/07_tfidf_by_period.R	포함	
+R/08_lda_by_period.R	포함	
+R/09_issue_terms_table.R	포함	
+R/10_issue_doc_counts.R	포함	
+R/11_issues_by_party.R	포함	
+R/12_coding_sample.R	포함	
+R/13_message_function.R	포함	
+R/14_flow3_wordcloud_lda.R	포함	
+R/14b_flow3_lda_party_only.R	포함	
+R/14c_flow3_k_compare.R	포함	
+R/14d_flow3_party_topics.R	포함	
+R/15_issue_share_bar.R	포함	
+R/16_volume_timeseries.R	포함	
+R/periods.R	포함	
+R/stopwords.R	포함	
+README/CLAUDE.md	포함	
+README/CONTEXT.md	포함	
+README/LLM_ChatGPT_분할실행_안내.md	포함	
+README/LLM_실행환경.md	포함(가림)	계정 해시 2개 → 계정A/B
+README/README.md	포함	
+README/방법론_LLM_메시지분류.md	포함	
+README/보고서_분석결과_아웃라인.md	포함	
+README/조정양식_설명_test80.md	포함	
+data/analysis_corpus.csv	제외	제목·설명·자막·OCR 원문 (분석용 코퍼스)
+data/assign/assign_awon.csv	제외	제목·설명·태그 원문 (받아쓰기 분담표)
+data/assign/assign_wonseok.csv	제외	제목·설명·태그 원문 (받아쓰기 분담표)
+data/assign/assign_yuri.csv	제외	제목·설명·태그 원문 (받아쓰기 분담표)
+data/coding/coding_pilot_awon.html	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/coding_pilot_awon.xlsx	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/coding_pilot_wonseok.html	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/coding_pilot_wonseok.xlsx	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/coding_test_awon.xlsx	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/coding_test_wonseok.xlsx	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/round1/coding_pilot_r1_awon.xlsx	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/round1/coding_pilot_r1_wonseok.xlsx	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/test80/coding_test80_awon_AI입력금지.xlsx	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding/test80/coding_test80_wonseok_AI입력금지.xlsx	제외	코더 시트 (영상별 제목·자막·OCR 원문)
+data/coding_sample_276.csv	포함	
+data/coding_sample_reserve.csv	포함	
+data/collection/00_scope/channels.csv	포함	
+data/collection/00_scope/elections.csv	포함	
+data/collection/00_scope/inclusion_rules.md	포함	
+data/collection/01_inventory/UC1BidQrI74hWSIN3EMdvTVQ.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UC4KdOy46f0HCJBqTiq7MLPg.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCBbaSGfMLK1e9p22zjs0Ksw.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCGd1rNecfS_MND8PQsKOJhQ.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCKsehTG1cZIeb80J4AyiJ6Q.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCNJM6dqu70Qr6VaseiW1Org.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCQYp37Nj_mtWIt4v4dQxPdw.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCcl16CxYqlbKQJVCfdhSJVw.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCdkv2W-p3wEK5REQHfu7OKA.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCeXj8x9FUvAZPw9JBPBjKxA.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCoQD2xsqwzJA93PTIYERokg.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/UCpjghsdqqD4J8cXAvWuWHPw.csv	제외	채널별 수집 목록 원본 (제목·설명)
+data/collection/01_inventory/_collection_summary.csv	포함	
+data/dev_ids.csv	포함	
+data/exclusion_log.csv	포함	
+data/flow3_docs.csv	포함	
+data/issue_docs.csv	포함	
+data/llm_blocks/README.md	포함	
+data/llm_blocks/block_01.csv	포함	
+data/llm_blocks/block_02.csv	포함	
+data/llm_blocks/block_03.csv	포함	
+data/llm_blocks/block_04.csv	포함	
+data/llm_blocks/block_05.csv	포함	
+data/llm_blocks/block_06.csv	포함	
+data/llm_blocks/block_07.csv	포함	
+data/llm_blocks/block_08.csv	포함	
+data/llm_blocks/block_09.csv	포함	
+data/llm_blocks/block_10.csv	포함	
+data/llm_blocks/block_11.csv	포함	
+data/llm_blocks/block_12.csv	포함	
+data/llm_blocks/block_13.csv	포함	
+data/llm_blocks/block_log.csv	포함(가림)	계정 해시 14개 → 계정A/B
+data/llm_queue.csv	포함	
+data/ocr/ocr_log.txt	포함	UTF-8 아님, 그대로 복사
+data/ocr/ocr_log_retry.txt	포함	UTF-8 아님, 그대로 복사
+data/ocr/ocr_text.csv	제외	OCR 원문
+data/ocr/ocr_text_all.csv	제외	OCR 원문
+data/ocr/ocr_text_retry.csv	제외	OCR 원문
+data/periods.csv	포함	
+data/repetition_flags.csv	제외	자막 원문(text 열)
+data/shorts_all.csv	열 삭제(A)	삭제 열: title, description, tags
+data/special_cases.csv	제외	제목·설명·자막 원문
+data/tokens_nouns.csv	포함	부분 원문 열: word
+data/transcripts/transcribe_log.txt	제외	자막 원문 (영상마다 자막 앞부분을 찍은 전사 로그)
+data/transcripts/transcripts.csv	제외	자막 원문
+data/transcripts/transcripts_all.csv	제외	자막 원문
+data/transcripts/transcripts_awon.csv	제외	자막 원문
+data/transcripts/transcripts_manual.csv	제외	자막 원문
+data/transcripts/transcripts_pilot.csv	제외	자막 원문
+data/transcripts/transcripts_yuri.csv	제외	자막 원문
+dict/asr_corrections.csv	포함	
+dict/asr_corrections_applied.csv	포함	
+dict/final_issues.csv	포함	
+dict/flow3_candidate_confirm.csv	포함	
+dict/flow3_keywords.csv	포함	
+dict/flow3_topic_names.csv	포함	
+dict/issue_keywords.csv	포함	
+dict/issue_relevance_labels.csv	포함	
+dict/josa_stripped.csv	포함	
+dict/lda_generic.csv	포함	부분 원문 열: word
+dict/ocr_corrections.csv	포함	
+dict/ocr_corrections_applied.csv	포함	
+dict/stopwords.csv	포함	부분 원문 열: word
+dict/token_fixes.csv	포함	
+dict/user_dict.csv	포함	
+dict/user_dict_added.csv	포함	
+output/flow3/fig_lda_top20.png	포함	
+output/flow3/fig_wordcloud_all.png	포함	
+output/flow3/fig_wordcloud_party.png	포함	
+output/flow3/flow3_top100_words.csv	포함	부분 원문 열: word
+output/flow3/k_compare/fig_k_metrics.png	포함	
+output/flow3/k_compare/k_compare_summary.md	포함	
+output/flow3/k_compare/k_metrics.csv	포함	
+output/flow3/k_compare/k_topic_terms.csv	포함	
+output/flow3/lda_doc_topics.csv	포함	부분 원문 열: title
+output/flow3/lda_k_selection.csv	포함	
+output/flow3/lda_model.rds	포함	
+output/flow3/lda_topic_docs.csv	포함	
+output/flow3/lda_topic_examples.csv	포함	부분 원문 열: title
+output/flow3/lda_topic_terms.csv	포함	
+output/flow3/party_topics/fig_party_topic_heatmap.png	포함	
+output/flow3/party_topics/fig_wc_party_own_top.png	포함	
+output/flow3/party_topics/fig_wc_top_topic_by_party.png	포함	
+output/flow3/party_topics/fig_wc_top_topic_overall.png	포함	
+output/flow3/party_topics/party_topic_share.csv	포함	
+output/flow3/party_topics/party_topic_share_wide.csv	포함	
+output/flow3/party_topics/party_topic_summary.md	포함	
+output/flow3/party_topics/wc_words.csv	포함	부분 원문 열: word
+output/flow3/precision/flow3_precision_result.md	포함	
+output/flow3/precision/flow3_precision_sample.csv	인용 삭제(A2)	인용 열 삭제: context
+output/flow3/precision/flow3_precision_sheet.xlsx	제외	판정 시트 (제목·자막·OCR 원문)
+output/flow3/word_freq_party.csv	포함	부분 원문 열: word
+output/flow3_sens_party/fig_lda_top20.png	포함	
+output/flow3_sens_party/lda_doc_topics.csv	포함	부분 원문 열: title
+output/flow3_sens_party/lda_k_selection.csv	포함	
+output/flow3_sens_party/lda_model.rds	포함	
+output/flow3_sens_party/lda_topic_docs.csv	포함	
+output/flow3_sens_party/lda_topic_examples.csv	포함	부분 원문 열: title
+output/flow3_sens_party/lda_topic_terms.csv	포함	
+output/flow3_sens_party/topic_match_main.csv	포함	
+output/issue/issue_candidates.md	포함	
+output/issue/issue_coverage.csv	포함	
+output/issue/issue_doc_counts.csv	포함	
+output/issue/issue_doc_counts_by_party.csv	포함	
+output/issue/issue_lda_only_examples.csv	포함	부분 원문 열: title
+output/issue/issue_precision.csv	포함	
+output/issue/issue_precision_sample.csv	인용 삭제(A2)	인용 열 삭제: context
+output/issue/issue_selection.md	포함	
+output/issue/issue_terms_by_period.csv	포함	부분 원문 열: word
+output/issue/issues_by_party.md	포함	
+output/issue/party_issue_share.csv	포함	
+output/issue/party_issue_share_wide.csv	포함	
+output/issue/theme_criteria.md	포함	
+output/issue/구간별_주요이슈_출처.md	포함	
+output/llm/isolation_check_20261206_113138_redacted.json	포함(가림)	계정 키 3개 → ***
+output/llm/isolation_check_20261206_113221_redacted.json	포함(가림)	계정 키 3개 → ***
+output/llm/isolation_check_20261206_113702_redacted.json	포함(가림)	계정 키 3개 → ***
+output/llm/isolation_check_20261206_114338_redacted.json	포함(가림)	계정 키 3개 → ***
+output/llm/isolation_check_20261206_114820_redacted.json	포함(가림)	계정 키 3개 → ***
+output/llm/isolation_check_20261206_120032_redacted.json	포함(가림)	계정 키 3개 → ***
+output/llm/llm_period_browse.xlsx	인용 삭제(A2)	삭제 열: 의미단위!표현
+output/llm/llm_units_period1.xlsx	인용 삭제(A2)	삭제 열: llm_units_period1.csv!quote
+output/llm/llm_units_period2.xlsx	인용 삭제(A2)	삭제 열: llm_units_period2.csv!quote
+output/llm/llm_units_period3.xlsx	인용 삭제(A2)	삭제 열: llm_units_period3.csv!quote
+output/llm/llm_units_period_all.csv	인용 삭제(A2)	인용 열 삭제: quote
+output/llm/llm_units_pilot_cli.csv	인용 삭제(A2)	인용 열 삭제: quote
+output/llm/llm_units_q01.xlsx	인용 삭제(A2)	삭제 열: llm_units_q01.csv!quote
+output/llm/llm_units_q02.xlsx	인용 삭제(A2)	삭제 열: llm_units_q02.csv!quote
+output/llm/llm_units_q03.xlsx	인용 삭제(A2)	삭제 열: llm_units_q03.csv!quote
+output/llm/llm_units_q04.xlsx	인용 삭제(A2)	삭제 열: llm_units_q04.csv!quote
+output/llm/llm_units_q05.xlsx	인용 삭제(A2)	삭제 열: llm_units_q05.csv!quote
+output/llm/llm_units_q06.xlsx	인용 삭제(A2)	삭제 열: llm_units_q06.csv!quote
+output/llm/llm_units_q07.xlsx	인용 삭제(A2)	삭제 열: llm_units_q07.csv!quote
+output/llm/llm_units_q08.xlsx	인용 삭제(A2)	삭제 열: llm_units_q08.csv!quote
+output/llm/llm_units_q09.xlsx	인용 삭제(A2)	삭제 열: llm_units_q09.csv!quote
+output/llm/llm_units_q10.xlsx	인용 삭제(A2)	삭제 열: llm_units_q10.csv!quote
+output/llm/llm_units_q11.xlsx	인용 삭제(A2)	삭제 열: llm_units_q11.csv!quote
+output/llm/llm_units_q12.xlsx	인용 삭제(A2)	삭제 열: llm_units_q12.csv!quote
+output/llm/llm_units_q13.xlsx	인용 삭제(A2)	삭제 열: llm_units_q13.csv!quote
+output/llm/llm_units_test80.csv	인용 삭제(A2)	인용 열 삭제: quote
+output/llm/llm_videos_period1.xlsx	포함	
+output/llm/llm_videos_period2.xlsx	포함	
+output/llm/llm_videos_period3.xlsx	포함	
+output/llm/llm_videos_period_all.csv	포함(가림)	계정 해시 3520개 → 계정A/B
+output/llm/llm_videos_pilot_cli.csv	포함	
+output/llm/llm_videos_q01.xlsx	포함	
+output/llm/llm_videos_q02.xlsx	포함	
+output/llm/llm_videos_q03.xlsx	포함	
+output/llm/llm_videos_q04.xlsx	포함	
+output/llm/llm_videos_q05.xlsx	포함	
+output/llm/llm_videos_q06.xlsx	포함	
+output/llm/llm_videos_q07.xlsx	포함	
+output/llm/llm_videos_q08.xlsx	포함	
+output/llm/llm_videos_q09.xlsx	포함	
+output/llm/llm_videos_q10.xlsx	포함	
+output/llm/llm_videos_q11.xlsx	포함	
+output/llm/llm_videos_q12.xlsx	포함	
+output/llm/llm_videos_q13.xlsx	포함	
+output/llm/llm_videos_test80.csv	포함	
+output/llm/period_all_check.md	포함(가림)	계정 해시 17개 → 계정A/B
+output/llm/period_all_check_fail.csv	포함	
+output/llm/pilot_cli_vs_coders.md	포함	
+output/llm/pilot_cli_vs_coders_agreement.csv	포함	
+output/llm/pilot_cli_vs_coders_units.csv	인용 삭제(A2)	인용 열 삭제: quote_coder, quote_llm
+output/llm/pilot_cli_vs_coders_videos.csv	포함	
+output/llm/raw_period1.jsonl	인용 삭제(A2)	계정 키 114개 → ***; raw_text·units.quote 99개 삭제
+output/llm/raw_period2.jsonl	인용 삭제(A2)	계정 키 684개 → ***; raw_text·units.quote 893개 삭제
+output/llm/raw_period3.jsonl	인용 삭제(A2)	계정 키 729개 → ***; raw_text·units.quote 967개 삭제
+output/llm/raw_pilot_cli.jsonl	인용 삭제(A2)	계정 키 93개 → ***; raw_text·units.quote 131개 삭제
+output/llm/raw_pilot_cli_backup.jsonl	인용 삭제(A2)	계정 키 90개 → ***; raw_text·units.quote 129개 삭제
+output/llm/raw_q01.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 882개 삭제
+output/llm/raw_q02.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 942개 삭제
+output/llm/raw_q03.jsonl	인용 삭제(A2)	계정 키 753개 → ***; raw_text·units.quote 915개 삭제
+output/llm/raw_q04.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 934개 삭제
+output/llm/raw_q05.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 913개 삭제
+output/llm/raw_q06.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 919개 삭제
+output/llm/raw_q07.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 903개 삭제
+output/llm/raw_q08.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 919개 삭제
+output/llm/raw_q09.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 943개 삭제
+output/llm/raw_q10.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 946개 삭제
+output/llm/raw_q11.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 939개 삭제
+output/llm/raw_q12.jsonl	인용 삭제(A2)	계정 키 750개 → ***; raw_text·units.quote 900개 삭제
+output/llm/raw_q13.jsonl	인용 삭제(A2)	계정 키 36개 → ***; raw_text·units.quote 40개 삭제
+output/llm/raw_test80.jsonl	인용 삭제(A2)	계정 키 240개 → ***; raw_text·units.quote 301개 삭제
+output/llm/render_dev.jsonl	제외	LLM에 넣은 입력 전체 (제목·자막·OCR 원문)
+output/llm/render_pilot.jsonl	제외	LLM에 넣은 입력 전체 (제목·자막·OCR 원문)
+output/llm/render_test.jsonl	제외	LLM에 넣은 입력 전체 (제목·자막·OCR 원문)
+output/llm/system_prompt_rendered.txt	포함	
+output/message/fig_heatmap_issue_attack.png	포함	
+output/message/fig_heatmap_party.png	포함	
+output/message/fig_heatmap_party_period.png	포함	
+output/message/fig_issue_share_stacked.png	포함	
+output/message/issue_share_bar.csv	포함	
+output/message/msg_issue_overall.csv	포함	
+output/message/msg_issue_party.csv	포함	
+output/message/msg_party_overall.csv	포함	
+output/message/msg_party_period.csv	포함	
+output/message/msg_sensitivity.csv	포함	
+output/message/msg_summary.md	포함	
+output/message/msg_unit_share.csv	포함	
+output/message/msg_unit_share_overall.csv	포함	
+output/pilot_r1/pilot_r1_agreement.csv	포함	
+output/pilot_r1/pilot_r1_disagreements.md	제외	두 코더 불일치 문서 (의미 단위 인용 115개)
+output/pilot_r1/pilot_r1_unit_compare.csv	인용 삭제(A2)	인용 열 삭제: quote_wonseok, quote_awon
+output/pilot_r1/pilot_r1_video_compare.csv	포함	
+output/test80/test80_adjudication_AI입력금지.xlsx	보류(블라인드)	인용 열을 지워야 해서 사용자 터미널에서 --include-blind 로 만들 것
+output/test80/test80_adjudication_check.md	보류(블라인드)	인용 열을 지워야 해서 사용자 터미널에서 --include-blind 로 만들 것
+output/test80/test80_agreement.csv	포함	
+output/test80/test80_agreement_ci.csv	포함	
+output/test80/test80_disagreements.md	제외	두 코더 불일치 문서 (pilot_r1 판과 같은 형식, 블라인드라 내용은 안 봄)
+output/test80/test80_gold_videos_AI입력금지.csv	보류(블라인드)	인용 열을 지워야 해서 사용자 터미널에서 --include-blind 로 만들 것
+output/test80/test80_llm_by_party.csv	포함	
+output/test80/test80_llm_diagnostics.md	포함	
+output/test80/test80_llm_errors_AI입력금지.csv	보류(블라인드)	인용 열을 지워야 해서 사용자 터미널에서 --include-blind 로 만들 것
+output/test80/test80_llm_errors_summary_AI입력금지.md	보류(블라인드)	인용 열을 지워야 해서 사용자 터미널에서 --include-blind 로 만들 것
+output/test80/test80_llm_errors_summary_AI입력금지.xlsx	보류(블라인드)	인용 열을 지워야 해서 사용자 터미널에서 --include-blind 로 만들 것
+output/test80/test80_llm_eval.csv	포함	
+output/test80/test80_llm_eval.md	포함	
+output/test80/test80_llm_units_eval.csv	포함	
+output/test80/test80_llm_units_eval.md	포함	
+output/test80/test80_unit_compare.csv	보류(블라인드)	인용 열을 지워야 해서 사용자 터미널에서 --include-blind 로 만들 것
+output/test80/test80_video_compare.csv	보류(블라인드)	인용 열을 지워야 해서 사용자 터미널에서 --include-blind 로 만들 것
+output/tfidf_lda/lda_doc_topics.csv	포함	
+output/tfidf_lda/lda_k_selection.csv	포함	
+output/tfidf_lda/lda_models.rds	포함	
+output/tfidf_lda/lda_topic_docs.csv	포함	부분 원문 열: title
+output/tfidf_lda/lda_topics_by_period.csv	포함	
+output/tfidf_lda/party_lda_topic_share.csv	포함	
+output/tfidf_lda/party_lda_topic_share_wide.csv	포함	
+output/tfidf_lda/party_tfidf_by_period.csv	포함	부분 원문 열: word
+output/tfidf_lda/party_tfidf_by_period_wide.csv	포함	
+output/tfidf_lda/tfidf_by_period.csv	포함	부분 원문 열: word
+output/tfidf_lda/tfidf_by_period_wide.csv	포함	
+output/tfidf_lda/tfidf_period1_split_sim.csv	포함	
+output/tfidf_lda/tfidf_period1_split_top.csv	포함	부분 원문 열: word
+output/tokens/fig6_wordcloud_by_party.png	포함	
+output/tokens/nfc_rerun_diff.md	포함	
+output/tokens/token_top100.csv	포함	부분 원문 열: word
+output/tokens/token_top100_filtered.csv	포함	부분 원문 열: word
+output/tokens/token_top300.csv	포함	부분 원문 열: word
+output/tokens/tokens_titles.csv	포함	부분 원문 열: word
+output/tokens/top100_by_period.csv	포함	부분 원문 열: word
+output/tokens/top100_by_period_wide.csv	포함	
+output/tokens/word_freq_by_party.csv	포함	부분 원문 열: word
+output/tokens/wordcloud_개혁신당.png	포함	
+output/tokens/wordcloud_더불어민주당.png	포함	
+output/tokens/wordcloud_정의당.png	포함	
+output/tokens/wordcloud_조국혁신당.png	포함	
+output/volume/fig_volume_daily.png	포함	
+output/volume/fig_volume_daily_by_party.png	포함	
+output/volume/fig_volume_daily_개혁신당.png	포함	
+output/volume/fig_volume_daily_국민의힘.png	포함	
+output/volume/fig_volume_daily_더불어민주당.png	포함	
+output/volume/fig_volume_daily_정의당.png	포함	
+output/volume/fig_volume_daily_조국혁신당.png	포함	
+output/volume/fig_volume_final.png	포함	
+output/volume/fig_volume_final_by_party.png	포함	
+output/volume/fig_volume_timeseries_draft.png	포함	
+output/volume/fig_volume_weekly.png	포함	
+output/volume/fig_volume_weekly_by_party.png	포함	
+output/volume/sensitivity_by_event.csv	포함	
+output/volume/sensitivity_runs.csv	포함	
+output/volume/surge_runs.csv	포함	
+output/volume/volume_daily.csv	포함	
+output/volume/volume_daily_by_party.csv	포함	
+output/volume/volume_final_period_n.csv	포함	
+output/volume/volume_final_weekly.csv	포함	
+output/volume/volume_monthly.csv	포함	
+output/volume/volume_weekly_by_party.csv	포함	
+prompts/llm_classify_v1.md	포함	
+scripts/bootstrap_test80_ci.py	포함	
+scripts/browse_llm_period.py	포함	
+scripts/check_adjudication_test80.py	포함	
+scripts/check_repetition.py	포함	
+scripts/collect_inventory.py	포함	
+scripts/compare_llm_pilot.py	포함	
+scripts/compare_pilot.py	포함	
+scripts/detail_llm_units_test80.py	포함	
+scripts/diagnose_llm_test80.py	포함	
+scripts/evaluate_llm_test80.py	포함	
+scripts/evaluate_llm_units_test80.py	포함	
+scripts/export_claude_transcripts.py	포함	
+scripts/export_disagreements_xlsx.py	포함	
+scripts/fill_video_gold_from_units.py	포함	
+scripts/flow3_precision.py	포함	
+scripts/flow3_select.py	포함	
+scripts/llm_classify.py	포함	
+scripts/make_coding_docs.py	포함	
+scripts/make_coding_sheets.py	포함	
+scripts/make_kits.py	포함	
+scripts/make_llm_queue.py	포함	
+scripts/make_public_release.py	포함	
+scripts/merge_inventory.py	포함	
+scripts/merge_llm_period.py	포함	
+scripts/merge_transcripts.py	포함	
+scripts/ocr_shorts.py	포함	
+scripts/plot_volume_by_party.py	포함	
+scripts/run_all_transcribe.sh	포함	
+scripts/run_block_wait.ps1	포함	
+scripts/split_assignments.py	포함	
+scripts/summarize_llm_errors_test80.py	포함	
+scripts/transcribe_shorts.py	포함	
+share/GPT_전달_코딩회차설계.md	포함	
+share/GPT_프롬프트_시험1회차.md	포함	
+share/README_공유.md	포함	
+share/pilot_round1_30.csv	제외	제목·자막·OCR 원문
+기록/CLAUDE_이전판_20261207.md	포함	
+기록/공개판/manifest_A2.tsv	포함	
+기록/공개판/공개판_준비.md	포함	
+기록/다음_할일.md	포함	
+기록/메모_아원_메시지코딩_점검.md	포함	
+기록/연구 절차 정리.docx	포함	
+기록/코드북_v1_초안.md	포함	
+논문/2202.12837v2.pdf	제외	논문 PDF (출판사 저작권, 참고문헌.md 로 대신)
+논문/In Validations We Trust The Impact of Imperfect Human Annotations as a Gold Standard on the Quality of Validation of Automated Content Analysis.pdf	제외	논문 PDF (출판사 저작권, 참고문헌.md 로 대신)
+논문/KCI_FI002844423.pdf	제외	논문 PDF (출판사 저작권, 참고문헌.md 로 대신)
+논문/KCI_FI003127210.pdf	제외	논문 PDF (출판사 저작권, 참고문헌.md 로 대신)
+논문/The Good  the Bad  and the Ugly   A Panel Study on the Reciprocal Effects of Negative  Dirty  and Positive Campaigning on Political Distrust.pdf	제외	논문 PDF (출판사 저작권, 참고문헌.md 로 대신)
+논문/petkevic-nai-2021-political-attacks-in-280-characters-or-less-a-new-tool-for-the-automated-classification-of-campaign.pdf	제외	논문 PDF (출판사 저작권, 참고문헌.md 로 대신)
+논문/정치학 분석에 사용하는 LLM 트레이닝 방법론.pdf	제외	논문 PDF (출판사 저작권, 참고문헌.md 로 대신)
+논문/참고문헌.md	포함	
+코드북/코드북_v1.3.md	포함	
+코드북/코드북_v1.4_후보_Dirty.md	포함	

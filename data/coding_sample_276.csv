@@ -1,0 +1,276 @@
+id,period,party,actor_name,actor_type,date,cell_N,cell_rank,set,weight,round,eval,test_weight
+H-HKEgWwl5U,1,국민의힘,윤석열,candidate,2022-02-04,190,1,pilot,NA,1,pilot,NA
+H5KcqAG5Lb4,1,국민의힘,국민의힘TV,party,2022-01-21,190,2,pilot,NA,2,test,47.5
+TgUJt_xPY0w,1,국민의힘,국민의힘TV,party,2022-02-14,190,3,pilot,NA,1,pilot,NA
+w7o5g5-OuaM,1,국민의힘,윤석열,candidate,2022-02-22,190,4,main,17.272727272727273,NA,test,47.5
+wbKLPo_M6n4,1,국민의힘,국민의힘TV,party,2022-03-03,190,5,main,17.272727272727273,NA,test,47.5
+AO3026LBlgI,1,국민의힘,윤석열,candidate,2022-02-18,190,6,main,17.272727272727273,NA,test,47.5
+dgKpGN9tgJg,1,국민의힘,국민의힘TV,party,2022-02-22,190,7,main,17.272727272727273,NA,unused,NA
+U9Sz_GQ6vBw,1,국민의힘,국민의힘TV,party,2022-02-07,190,8,main,17.272727272727273,NA,unused,NA
+x5zABVJeRHk,1,국민의힘,국민의힘TV,party,2022-02-09,190,9,main,17.272727272727273,NA,unused,NA
+rZYk2sldT4w,1,국민의힘,국민의힘TV,party,2022-02-22,190,10,main,17.272727272727273,NA,unused,NA
+9KKxDdpA6Ac,1,국민의힘,국민의힘TV,party,2022-03-03,190,11,main,17.272727272727273,NA,unused,NA
+yti1XB9A-Vs,1,국민의힘,윤석열,candidate,2022-02-25,190,12,main,17.272727272727273,NA,unused,NA
+ltTDluYuWxg,1,국민의힘,국민의힘TV,party,2022-02-19,190,13,main,17.272727272727273,NA,unused,NA
+vSrsFuFJx8A,1,국민의힘,국민의힘TV,party,2022-02-11,190,14,main,17.272727272727273,NA,unused,NA
+c7rGKMtnYFQ,1,더불어민주당,이재명,candidate,2022-01-21,344,1,pilot,NA,2,test,86
+-wOw4ZVaZIc,1,더불어민주당,이재명,candidate,2022-01-19,344,2,pilot,NA,2,test,86
+qg7CjvyOMLs,1,더불어민주당,이재명,candidate,2022-02-19,344,3,pilot,NA,2,test,86
+FdkSWL07XW8,1,더불어민주당,이재명,candidate,2022-02-02,344,4,main,31.272727272727273,NA,test,86
+lLzsrDd_dwA,1,더불어민주당,민주당티비 [더불어민주당],party,2022-02-13,344,5,main,31.272727272727273,NA,unused,NA
+DJSJziIephs,1,더불어민주당,이재명,candidate,2022-02-17,344,6,main,31.272727272727273,NA,unused,NA
+21PW_l5-jhk,1,더불어민주당,민주당티비 [더불어민주당],party,2022-02-07,344,7,main,31.272727272727273,NA,unused,NA
+RSic2kkQn90,1,더불어민주당,이재명,candidate,2022-03-07,344,8,main,31.272727272727273,NA,unused,NA
+C49P1YqbqxA,1,더불어민주당,이재명,candidate,2022-01-12,344,9,main,31.272727272727273,NA,unused,NA
+NXqbGy8tveA,1,더불어민주당,이재명,candidate,2022-02-22,344,10,main,31.272727272727273,NA,unused,NA
+PoJrnGZLVGw,1,더불어민주당,민주당티비 [더불어민주당],party,2022-02-03,344,11,main,31.272727272727273,NA,unused,NA
+pO8U7afzORU,1,더불어민주당,이재명,candidate,2022-02-16,344,12,main,31.272727272727273,NA,unused,NA
+ExRCHQR5Oow,1,더불어민주당,이재명,candidate,2022-01-13,344,13,main,31.272727272727273,NA,unused,NA
+Z-kPDMk6-LM,1,더불어민주당,이재명,candidate,2022-01-08,344,14,main,31.272727272727273,NA,unused,NA
+ZeQho9Vl68Y,1,정의당,심상정,candidate,2022-01-29,60,1,pilot,NA,2,test,15
+7tSLVftkkp4,1,정의당,심상정,candidate,2022-03-03,60,2,pilot,NA,1,pilot,NA
+s20aZliLXfA,1,정의당,정의당 TV,party,2022-01-09,60,3,pilot,NA,1,pilot,NA
+mccIA5lJMtg,1,정의당,심상정,candidate,2022-02-23,60,4,main,5.454545454545454,NA,test,15
+Qm6fk2cI-Uc,1,정의당,심상정,candidate,2022-02-23,60,5,main,5.454545454545454,NA,test,15
+lDTzZe4pjjU,1,정의당,심상정,candidate,2022-02-16,60,6,main,5.454545454545454,NA,test,15
+pfFCZgnxwr4,1,정의당,심상정,candidate,2022-03-04,60,7,main,5.454545454545454,NA,unused,NA
+BtRTdZWE_58,1,정의당,심상정,candidate,2022-02-09,60,8,main,5.454545454545454,NA,unused,NA
+RItmK-cg4mM,1,정의당,심상정,candidate,2022-02-10,60,9,main,5.454545454545454,NA,unused,NA
+IuWd-wmu9to,1,정의당,심상정,candidate,2022-02-23,60,10,main,5.454545454545454,NA,unused,NA
+m0BggmUydoE,1,정의당,심상정,candidate,2022-03-04,60,11,main,5.454545454545454,NA,unused,NA
+87VMScA8cQM,1,정의당,심상정,candidate,2022-02-21,60,12,main,5.454545454545454,NA,unused,NA
+Hzxz0BysWwU,1,정의당,정의당 TV,party,2022-02-21,60,14,main,5.454545454545454,NA,unused,NA
+CipaW3m1_us,1,정의당,심상정,candidate,2022-02-11,60,15,main,5.454545454545454,NA,unused,NA
+MY7R4G7baUE,2,국민의힘,국민의힘TV,party,2022-05-19,10,1,pilot,NA,1,pilot,NA
+wtW2AEpvDjA,2,국민의힘,국민의힘TV,party,2022-05-25,10,2,pilot,NA,2,test,2.5
+XDPfWQ_7YcM,2,국민의힘,국민의힘TV,party,2022-05-23,10,3,main,1.4285714285714286,NA,test,2.5
+N7GTvEJbCdY,2,국민의힘,국민의힘TV,party,2022-05-11,10,4,main,1.4285714285714286,NA,test,2.5
+carKjpZYVzM,2,국민의힘,국민의힘TV,party,2022-05-18,10,5,main,1.4285714285714286,NA,test,2.5
+80EYHHMT2rs,2,국민의힘,국민의힘TV,party,2022-05-22,10,7,main,1.4285714285714286,NA,unused,NA
+JaBrem5RZTs,2,국민의힘,국민의힘TV,party,2022-05-11,10,8,main,1.4285714285714286,NA,unused,NA
+BDf8SNTn9c0,2,국민의힘,국민의힘TV,party,2022-05-31,10,9,main,1.4285714285714286,NA,unused,NA
+Rx-Mk1SH9P8,2,국민의힘,국민의힘TV,party,2022-05-31,10,10,main,1.4285714285714286,NA,unused,NA
+-I97WcSxKSA,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-25,218,1,pilot,NA,1,pilot,NA
+FVCOoScb1Cw,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-19,218,2,pilot,NA,2,test,54.5
+_rfCTvz4jz4,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-17,218,3,pilot,NA,2,test,54.5
+h9JjhRagpds,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-17,218,5,main,19.818181818181817,NA,test,54.5
+Uu-0iC8Dy0M,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-27,218,6,main,19.818181818181817,NA,test,54.5
+8d8H26RpANk,2,더불어민주당,민주당티비 [더불어민주당],party,2022-04-13,218,7,main,19.818181818181817,NA,unused,NA
+tpRg4gCGPkY,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-25,218,8,main,19.818181818181817,NA,unused,NA
+-tWbm5WBGoA,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-04,218,9,main,19.818181818181817,NA,unused,NA
+asn19u4rZ-w,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-19,218,11,main,19.818181818181817,NA,unused,NA
+ew1JCVvjexQ,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-18,218,12,main,19.818181818181817,NA,unused,NA
+1wNF8w9ycYw,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-26,218,13,main,19.818181818181817,NA,unused,NA
+6wanE0rZuP0,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-31,218,14,main,19.818181818181817,NA,unused,NA
+XgQykyY_bXg,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-11,218,15,main,19.818181818181817,NA,unused,NA
+lPeFmmm4nBU,2,더불어민주당,민주당티비 [더불어민주당],party,2022-05-20,218,16,main,19.818181818181817,NA,unused,NA
+wguu6jUACsk,3,개혁신당,개혁신당,party,2024-03-16,27,1,pilot,NA,1,pilot,NA
+uK5JroOZugc,3,개혁신당,개혁신당,party,2024-03-19,27,2,pilot,NA,1,pilot,NA
+HVmPsRpnsdo,3,개혁신당,개혁신당,party,2024-03-05,27,3,pilot,NA,1,pilot,NA
+aCc88CYtvVI,3,개혁신당,개혁신당,party,2024-03-28,27,4,main,2.4545454545454546,NA,test,6.75
+H2QA5nKCyXU,3,개혁신당,개혁신당,party,2024-04-05,27,5,main,2.4545454545454546,NA,test,6.75
+iTbt5rwI7d4,3,개혁신당,개혁신당,party,2024-03-24,27,6,main,2.4545454545454546,NA,test,6.75
+9rMLtN5tbG0,3,개혁신당,개혁신당,party,2024-03-14,27,7,main,2.4545454545454546,NA,test,6.75
+YKKr9xTwYz4,3,개혁신당,개혁신당,party,2024-03-27,27,8,main,2.4545454545454546,NA,unused,NA
+fvjfp0jn_Y4,3,개혁신당,개혁신당,party,2024-03-06,27,9,main,2.4545454545454546,NA,unused,NA
+eFOUoRqI6jc,3,개혁신당,개혁신당,party,2024-03-14,27,11,main,2.4545454545454546,NA,unused,NA
+Cnqw1RCZpj4,3,개혁신당,개혁신당,party,2024-03-30,27,12,main,2.4545454545454546,NA,unused,NA
+tSSXIEGDpEE,3,개혁신당,개혁신당,party,2024-03-11,27,13,main,2.4545454545454546,NA,unused,NA
+3jOcGcgOlRg,3,개혁신당,개혁신당,party,2024-03-28,27,14,main,2.4545454545454546,NA,unused,NA
+DU6jVLyJe7E,3,개혁신당,개혁신당,party,2024-04-05,27,15,main,2.4545454545454546,NA,unused,NA
+vf8Jvu_sP30,3,국민의힘,국민의힘TV,party,2024-04-04,68,1,pilot,NA,2,test,17
+a3R_Y2zrPfw,3,국민의힘,국민의힘TV,party,2024-04-03,68,2,pilot,NA,2,test,17
+d1gtjtI8qAw,3,국민의힘,국민의힘TV,party,2024-03-26,68,3,pilot,NA,1,pilot,NA
+aURu6P1ScLw,3,국민의힘,국민의힘TV,party,2024-04-05,68,4,main,6.181818181818182,NA,test,17
+JvDBiKj0cqs,3,국민의힘,국민의힘TV,party,2024-04-06,68,5,main,6.181818181818182,NA,test,17
+iRqD_oVj-dc,3,국민의힘,국민의힘TV,party,2024-04-01,68,6,main,6.181818181818182,NA,unused,NA
+UTbqafTNt1U,3,국민의힘,국민의힘TV,party,2024-04-01,68,7,main,6.181818181818182,NA,unused,NA
+RzRBWwTp64A,3,국민의힘,국민의힘TV,party,2024-04-03,68,8,main,6.181818181818182,NA,unused,NA
+cAbSuLk5hKw,3,국민의힘,국민의힘TV,party,2024-03-30,68,9,main,6.181818181818182,NA,unused,NA
+RPOHB3SJ0V0,3,국민의힘,국민의힘TV,party,2024-04-05,68,10,main,6.181818181818182,NA,unused,NA
+4yxJLuAGgoo,3,국민의힘,국민의힘TV,party,2024-03-19,68,11,main,6.181818181818182,NA,unused,NA
+KHIef9f7vR4,3,국민의힘,국민의힘TV,party,2024-04-03,68,12,main,6.181818181818182,NA,unused,NA
+ieOE3OphB8o,3,국민의힘,국민의힘TV,party,2024-04-04,68,13,main,6.181818181818182,NA,unused,NA
+igLNjxR9RcM,3,국민의힘,국민의힘TV,party,2024-04-01,68,14,main,6.181818181818182,NA,unused,NA
+Kfh_BMvopEI,3,더불어민주당,민주당티비 [더불어민주당],party,2024-03-19,56,1,pilot,NA,1,pilot,NA
+OvXxJ-SdKZk,3,더불어민주당,민주당티비 [더불어민주당],party,2024-02-15,56,2,pilot,NA,2,test,14
+NC7c_guCTSQ,3,더불어민주당,민주당티비 [더불어민주당],party,2024-02-23,56,3,pilot,NA,2,test,14
+YL525e0uui4,3,더불어민주당,민주당티비 [더불어민주당],party,2024-04-02,56,4,main,5.090909090909091,NA,test,14
+vcBL1zevLU8,3,더불어민주당,민주당티비 [더불어민주당],party,2024-03-27,56,5,main,5.090909090909091,NA,test,14
+DciTdMTjihA,3,더불어민주당,민주당티비 [더불어민주당],party,2024-03-11,56,6,main,5.090909090909091,NA,unused,NA
+K6qtAP9WGOk,3,더불어민주당,민주당티비 [더불어민주당],party,2024-02-14,56,7,main,5.090909090909091,NA,unused,NA
+FZjtdVeiy-I,3,더불어민주당,민주당티비 [더불어민주당],party,2024-02-19,56,8,main,5.090909090909091,NA,unused,NA
+pLXQecX6UME,3,더불어민주당,민주당티비 [더불어민주당],party,2024-03-31,56,9,main,5.090909090909091,NA,unused,NA
+cEFL6OALfUs,3,더불어민주당,민주당티비 [더불어민주당],party,2024-04-01,56,10,main,5.090909090909091,NA,unused,NA
+YLZsLmF_rCM,3,더불어민주당,민주당티비 [더불어민주당],party,2024-03-04,56,11,main,5.090909090909091,NA,unused,NA
+Nx39HmYX5d4,3,더불어민주당,민주당티비 [더불어민주당],party,2024-02-27,56,12,main,5.090909090909091,NA,unused,NA
+QZCie_2Nons,3,더불어민주당,민주당티비 [더불어민주당],party,2024-03-06,56,13,main,5.090909090909091,NA,unused,NA
+4pYbRup6bLA,3,더불어민주당,민주당티비 [더불어민주당],party,2024-03-30,56,14,main,5.090909090909091,NA,unused,NA
+uL3Du_u8Rcw,3,정의당,정의당 TV,party,2024-03-19,65,1,pilot,NA,1,pilot,NA
+AVzVxu9Wddc,3,정의당,정의당 TV,party,2024-03-29,65,2,pilot,NA,1,pilot,NA
+b3bWt4SyTQ4,3,정의당,정의당 TV,party,2024-03-24,65,3,pilot,NA,1,pilot,NA
+E9qu9UuG5ck,3,정의당,정의당 TV,party,2024-04-04,65,4,main,5.909090909090909,NA,test,16.25
+79fDTm8TADc,3,정의당,정의당 TV,party,2024-03-25,65,5,main,5.909090909090909,NA,test,16.25
+p1fy9QDAnA0,3,정의당,정의당 TV,party,2024-03-28,65,6,main,5.909090909090909,NA,test,16.25
+ul_ylpwEq5U,3,정의당,정의당 TV,party,2024-04-06,65,7,main,5.909090909090909,NA,test,16.25
+6Y5dvtTNDFg,3,정의당,정의당 TV,party,2024-03-16,65,8,main,5.909090909090909,NA,unused,NA
+189VSte2-4I,3,정의당,정의당 TV,party,2024-03-22,65,10,main,5.909090909090909,NA,unused,NA
+qMNBlPlHT80,3,정의당,정의당 TV,party,2024-04-09,65,11,main,5.909090909090909,NA,unused,NA
+yV9Ux1hw4O8,3,정의당,정의당 TV,party,2024-04-01,65,12,main,5.909090909090909,NA,unused,NA
+zK_RP8FJ1VU,3,정의당,정의당 TV,party,2024-03-29,65,13,main,5.909090909090909,NA,unused,NA
+I7hLUXqZVX4,3,정의당,정의당 TV,party,2024-04-08,65,15,main,5.909090909090909,NA,unused,NA
+x4t4NLt_tag,3,정의당,정의당 TV,party,2024-04-08,65,16,main,5.909090909090909,NA,unused,NA
+E5ym9hjKF4o,3,조국혁신당,불싸조TV,party,2024-03-21,27,1,pilot,NA,2,test,6.75
+-b1XFDyZGIQ,3,조국혁신당,불싸조TV,party,2024-03-15,27,2,pilot,NA,2,test,6.75
+duqtX5bgs3Y,3,조국혁신당,불싸조TV,party,2024-03-20,27,3,pilot,NA,2,test,6.75
+Zw2u3DZ_KmQ,3,조국혁신당,불싸조TV,party,2024-03-24,27,4,main,2.4545454545454546,NA,test,6.75
+otOc4QkmZDs,3,조국혁신당,불싸조TV,party,2024-03-24,27,5,main,2.4545454545454546,NA,unused,NA
+GZf9ttr-pzI,3,조국혁신당,불싸조TV,party,2024-03-21,27,6,main,2.4545454545454546,NA,unused,NA
+6SRroSKlL8U,3,조국혁신당,불싸조TV,party,2024-03-21,27,7,main,2.4545454545454546,NA,unused,NA
+7D85JrLMhBg,3,조국혁신당,불싸조TV,party,2024-03-20,27,8,main,2.4545454545454546,NA,unused,NA
+C2t78nsVDek,3,조국혁신당,불싸조TV,party,2024-03-21,27,9,main,2.4545454545454546,NA,unused,NA
+gh19nXUP6nc,3,조국혁신당,불싸조TV,party,2024-03-31,27,10,main,2.4545454545454546,NA,unused,NA
+6dc518I9J5M,3,조국혁신당,불싸조TV,party,2024-04-03,27,11,main,2.4545454545454546,NA,unused,NA
+8Wg5DZJf_Yo,3,조국혁신당,불싸조TV,party,2024-04-03,27,12,main,2.4545454545454546,NA,unused,NA
+sc9OMv8mNrY,3,조국혁신당,불싸조TV,party,2024-03-24,27,13,main,2.4545454545454546,NA,unused,NA
+HuS-VREl0E4,3,조국혁신당,불싸조TV,party,2024-03-21,27,14,main,2.4545454545454546,NA,unused,NA
+2rGOdUE69Gk,4,개혁신당,이준석,candidate,2025-05-12,552,1,pilot,NA,1,pilot,NA
+Hyo1UFlVbaU,4,개혁신당,이준석,candidate,2025-05-30,552,2,pilot,NA,1,pilot,NA
+R8_AJAPVI_0,4,개혁신당,이준석,candidate,2025-04-04,552,3,pilot,NA,2,test,138
+lpgtkYjVQmg,4,개혁신당,이준석,candidate,2025-05-09,552,4,main,50.18181818181818,NA,test,138
+CcwWd9qJ1_k,4,개혁신당,이준석,candidate,2025-05-16,552,5,main,50.18181818181818,NA,test,138
+Befw0GjiavY,4,개혁신당,이준석,candidate,2025-05-06,552,6,main,50.18181818181818,NA,test,138
+usIL3FXyVNk,4,개혁신당,이준석,candidate,2025-05-20,552,7,main,50.18181818181818,NA,unused,NA
+SSVMi80ufQs,4,개혁신당,이준석,candidate,2025-04-24,552,8,main,50.18181818181818,NA,unused,NA
+j1Ys2ZOoOx4,4,개혁신당,이준석,candidate,2025-06-01,552,9,main,50.18181818181818,NA,unused,NA
+Jc_R-ejVaPE,4,개혁신당,이준석,candidate,2025-05-13,552,10,main,50.18181818181818,NA,unused,NA
+F3UO-m5J6pw,4,개혁신당,이준석,candidate,2025-05-18,552,11,main,50.18181818181818,NA,unused,NA
+eJgJL-SGZA0,4,개혁신당,이준석,candidate,2025-04-15,552,12,main,50.18181818181818,NA,unused,NA
+Ir7p82C4d-k,4,개혁신당,이준석,candidate,2025-04-24,552,13,main,50.18181818181818,NA,unused,NA
+wnqc-HpnmCI,4,개혁신당,이준석,candidate,2025-04-24,552,14,main,50.18181818181818,NA,unused,NA
+FJPWA8Ell6I,4,국민의힘,김문수,candidate,2025-04-18,494,1,pilot,NA,1,pilot,NA
+mf0pGEss5hQ,4,국민의힘,김문수,candidate,2025-05-31,494,2,pilot,NA,2,test,123.5
+CYQQHQSvCCc,4,국민의힘,김문수,candidate,2025-04-27,494,3,pilot,NA,2,test,123.5
+jYLHIZ3uUes,4,국민의힘,국민의힘TV,party,2025-04-07,494,4,main,44.90909090909091,NA,test,123.5
+4AJkAr9U9nY,4,국민의힘,김문수,candidate,2025-04-30,494,6,main,44.90909090909091,NA,test,123.5
+_YYb5-FxHLM,4,국민의힘,국민의힘TV,party,2025-05-01,494,7,main,44.90909090909091,NA,unused,NA
+gzeZJcQzkW8,4,국민의힘,국민의힘TV,party,2025-04-18,494,8,main,44.90909090909091,NA,unused,NA
+8fOeaTFlGFk,4,국민의힘,국민의힘TV,party,2025-04-25,494,9,main,44.90909090909091,NA,unused,NA
+DwW6dlspids,4,국민의힘,국민의힘TV,party,2025-04-26,494,10,main,44.90909090909091,NA,unused,NA
+uuxTcaxx3lQ,4,국민의힘,국민의힘TV,party,2025-04-19,494,12,main,44.90909090909091,NA,unused,NA
+iHVoq6rl738,4,국민의힘,김문수,candidate,2025-05-27,494,13,main,44.90909090909091,NA,unused,NA
+cwTiHo-wcr4,4,국민의힘,김문수,candidate,2025-05-18,494,14,main,44.90909090909091,NA,unused,NA
+8AdZFPgh9CU,4,국민의힘,김문수,candidate,2025-05-04,494,15,main,44.90909090909091,NA,unused,NA
+gZISISUywnY,4,국민의힘,김문수,candidate,2025-04-10,494,16,main,44.90909090909091,NA,unused,NA
+g14tEHdDg8M,4,더불어민주당,이재명,candidate,2025-04-16,494,1,pilot,NA,1,pilot,NA
+9GgAFWQTgIo,4,더불어민주당,이재명,candidate,2025-05-22,494,2,pilot,NA,1,pilot,NA
+MNUVzaj_JJ0,4,더불어민주당,이재명,candidate,2025-05-05,494,3,pilot,NA,2,test,123.5
+PkiVgEQaHUU,4,더불어민주당,민주당티비 [더불어민주당],party,2025-05-16,494,4,main,44.90909090909091,NA,test,123.5
+dqYm2IfRbi8,4,더불어민주당,이재명,candidate,2025-05-26,494,6,main,44.90909090909091,NA,test,123.5
+0ykA7Tszr74,4,더불어민주당,민주당티비 [더불어민주당],party,2025-06-01,494,7,main,44.90909090909091,NA,test,123.5
+gHvOBINtCGg,4,더불어민주당,민주당티비 [더불어민주당],party,2025-05-22,494,8,main,44.90909090909091,NA,unused,NA
+f1mlAGQZ1Tg,4,더불어민주당,이재명,candidate,2025-05-13,494,9,main,44.90909090909091,NA,unused,NA
+fyYksXdI-Jg,4,더불어민주당,이재명,candidate,2025-05-05,494,10,main,44.90909090909091,NA,unused,NA
+BaqkDNPS94I,4,더불어민주당,이재명,candidate,2025-04-20,494,11,main,44.90909090909091,NA,unused,NA
+5feGjgRkNeo,4,더불어민주당,이재명,candidate,2025-04-16,494,12,main,44.90909090909091,NA,unused,NA
+iurMyOqiYVc,4,더불어민주당,이재명,candidate,2025-05-07,494,13,main,44.90909090909091,NA,unused,NA
+A92029ebV4M,4,더불어민주당,민주당티비 [더불어민주당],party,2025-05-30,494,14,main,44.90909090909091,NA,unused,NA
+9c-xiFcFyOI,4,더불어민주당,이재명,candidate,2025-05-26,494,15,main,44.90909090909091,NA,unused,NA
+yJIm__3deJI,4,정의당,정의당 TV,party,2025-04-30,66,1,pilot,NA,2,test,16.5
+rWTPTsf2Ld4,4,정의당,정의당 TV,party,2025-05-20,66,2,pilot,NA,1,pilot,NA
+xaEd9gWi1JE,4,정의당,정의당 TV,party,2025-05-20,66,3,pilot,NA,2,test,16.5
+OtpRFAVCTPY,4,정의당,정의당 TV,party,2025-06-01,66,5,main,6,NA,test,16.5
+p-gC0ikZgcI,4,정의당,정의당 TV,party,2025-05-23,66,6,main,6,NA,test,16.5
+A7GB9oqabao,4,정의당,정의당 TV,party,2025-05-02,66,7,main,6,NA,unused,NA
+kwMJcPzJwN0,4,정의당,정의당 TV,party,2025-05-11,66,8,main,6,NA,unused,NA
+3QaMesspBR8,4,정의당,정의당 TV,party,2025-05-02,66,9,main,6,NA,unused,NA
+35szGjvh6Sg,4,정의당,정의당 TV,party,2025-05-20,66,10,main,6,NA,unused,NA
+4PiMqYe1Puc,4,정의당,정의당 TV,party,2025-05-14,66,11,main,6,NA,unused,NA
+RG1aJ8Uuq5Q,4,정의당,정의당 TV,party,2025-05-16,66,13,main,6,NA,unused,NA
+qSPbpcizeTs,4,정의당,정의당 TV,party,2025-05-22,66,14,main,6,NA,unused,NA
+r0bejqAIMbA,4,정의당,정의당 TV,party,2025-05-20,66,15,main,6,NA,unused,NA
+eMkgBhVj4Ts,4,정의당,정의당 TV,party,2025-05-14,66,16,main,6,NA,unused,NA
+toNgPgtaTqs,4,조국혁신당,불싸조TV,party,2025-04-21,91,1,pilot,NA,2,test,22.75
+1HIkQa-AgoI,4,조국혁신당,불싸조TV,party,2025-06-01,91,2,pilot,NA,1,pilot,NA
+6QZEZscsbL8,4,조국혁신당,불싸조TV,party,2025-04-24,91,3,pilot,NA,1,pilot,NA
+3UUzDu6WRTM,4,조국혁신당,불싸조TV,party,2025-05-08,91,4,main,8.272727272727273,NA,test,22.75
+DRV-UM31jsg,4,조국혁신당,불싸조TV,party,2025-04-17,91,5,main,8.272727272727273,NA,test,22.75
+QDDBghw-JGY,4,조국혁신당,불싸조TV,party,2025-05-01,91,6,main,8.272727272727273,NA,test,22.75
+pOmZfwS0BqI,4,조국혁신당,불싸조TV,party,2025-04-07,91,7,main,8.272727272727273,NA,unused,NA
+BRKkaUM2dSA,4,조국혁신당,불싸조TV,party,2025-04-14,91,8,main,8.272727272727273,NA,unused,NA
+uckoFlyY-_M,4,조국혁신당,불싸조TV,party,2025-04-28,91,9,main,8.272727272727273,NA,unused,NA
+eTMQXZcGf8Y,4,조국혁신당,불싸조TV,party,2025-05-29,91,10,main,8.272727272727273,NA,unused,NA
+IrDeB1N_PIo,4,조국혁신당,불싸조TV,party,2025-05-20,91,11,main,8.272727272727273,NA,unused,NA
+XTmWVhnQEVI,4,조국혁신당,불싸조TV,party,2025-04-07,91,12,main,8.272727272727273,NA,unused,NA
+eJwETwj2ZDE,4,조국혁신당,불싸조TV,party,2025-04-30,91,13,main,8.272727272727273,NA,unused,NA
+fYRXxSFIhdQ,4,조국혁신당,불싸조TV,party,2025-05-26,91,14,main,8.272727272727273,NA,unused,NA
+-pg0dqfeo7c,5,개혁신당,개혁신당,party,2026-05-05,55,1,pilot,NA,2,test,13.75
+fjoo95Saws4,5,개혁신당,개혁신당,party,2026-04-27,55,2,pilot,NA,1,pilot,NA
+L3uaPhwnQlc,5,개혁신당,개혁신당,party,2026-04-10,55,3,pilot,NA,2,test,13.75
+i5GkwDDZ2F4,5,개혁신당,개혁신당,party,2026-05-29,55,4,main,5,NA,test,13.75
+jE-aIu6SArM,5,개혁신당,개혁신당,party,2026-04-09,55,5,main,5,NA,test,13.75
+g2YnznCHbK4,5,개혁신당,개혁신당,party,2026-05-25,55,6,main,5,NA,unused,NA
+oNfq5jF-Sko,5,개혁신당,개혁신당,party,2026-04-07,55,7,main,5,NA,unused,NA
+wEAsDMm2QDE,5,개혁신당,개혁신당,party,2026-05-12,55,8,main,5,NA,unused,NA
+wv3Vhc5VDC4,5,개혁신당,개혁신당,party,2026-04-27,55,9,main,5,NA,unused,NA
+EkZ_fMxdNqI,5,개혁신당,개혁신당,party,2026-05-08,55,10,main,5,NA,unused,NA
+msSNTU1eXy8,5,개혁신당,개혁신당,party,2026-04-07,55,11,main,5,NA,unused,NA
+opkmNxmEPIg,5,개혁신당,개혁신당,party,2026-05-12,55,12,main,5,NA,unused,NA
+Msr8_WALfwU,5,개혁신당,개혁신당,party,2026-04-14,55,13,main,5,NA,unused,NA
+cv36cZ1nZQ8,5,개혁신당,개혁신당,party,2026-04-07,55,14,main,5,NA,unused,NA
+UNymFxKFcA0,5,국민의힘,국민의힘TV,party,2026-05-21,312,1,pilot,NA,2,test,78
+CflZt8CCEhE,5,국민의힘,국민의힘TV,party,2026-05-31,312,2,pilot,NA,2,test,78
+HFZhKU5INcg,5,국민의힘,국민의힘TV,party,2026-04-28,312,3,pilot,NA,1,pilot,NA
+qlr9guB1tTQ,5,국민의힘,국민의힘TV,party,2026-05-20,312,4,main,28.363636363636363,NA,test,78
+_czjRuitWX4,5,국민의힘,국민의힘TV,party,2026-05-20,312,5,main,28.363636363636363,NA,test,78
+9kzizgObqd4,5,국민의힘,국민의힘TV,party,2026-05-28,312,6,main,28.363636363636363,NA,unused,NA
+N-Cw5cBHusc,5,국민의힘,국민의힘TV,party,2026-04-21,312,7,main,28.363636363636363,NA,unused,NA
+iBMJ4yaf9bs,5,국민의힘,국민의힘TV,party,2026-04-26,312,8,main,28.363636363636363,NA,unused,NA
+-6MYP6_K-WE,5,국민의힘,국민의힘TV,party,2026-04-14,312,9,main,28.363636363636363,NA,unused,NA
+YtZmmgyprBY,5,국민의힘,국민의힘TV,party,2026-05-21,312,10,main,28.363636363636363,NA,unused,NA
+JnrSEIBG9sg,5,국민의힘,국민의힘TV,party,2026-04-24,312,11,main,28.363636363636363,NA,unused,NA
+zOkooU81DUg,5,국민의힘,국민의힘TV,party,2026-05-18,312,12,main,28.363636363636363,NA,unused,NA
+g3eJLTAOv8E,5,국민의힘,국민의힘TV,party,2026-06-02,312,13,main,28.363636363636363,NA,unused,NA
+U1W-YJPIaNs,5,국민의힘,국민의힘TV,party,2026-04-24,312,14,main,28.363636363636363,NA,unused,NA
+e_8d-y0rVnI,5,더불어민주당,민주당티비 [더불어민주당],party,2026-05-22,65,1,pilot,NA,2,test,16.25
+OKE7u1W91F8,5,더불어민주당,민주당티비 [더불어민주당],party,2026-04-13,65,2,pilot,NA,1,pilot,NA
+TThy0bpyKDg,5,더불어민주당,민주당티비 [더불어민주당],party,2026-05-26,65,3,pilot,NA,1,pilot,NA
+sUlfhH2lKho,5,더불어민주당,민주당티비 [더불어민주당],party,2026-04-20,65,5,main,5.909090909090909,NA,test,16.25
+N2sCLYnkBVU,5,더불어민주당,민주당티비 [더불어민주당],party,2026-05-22,65,6,main,5.909090909090909,NA,test,16.25
+cCBqCGLL2Ac,5,더불어민주당,민주당티비 [더불어민주당],party,2026-04-20,65,7,main,5.909090909090909,NA,test,16.25
+6mDuS1EnLKU,5,더불어민주당,민주당티비 [더불어민주당],party,2026-05-25,65,8,main,5.909090909090909,NA,unused,NA
+ojIQwOiQS4g,5,더불어민주당,민주당티비 [더불어민주당],party,2026-05-26,65,9,main,5.909090909090909,NA,unused,NA
+VELuFKyRnRE,5,더불어민주당,민주당티비 [더불어민주당],party,2026-04-20,65,10,main,5.909090909090909,NA,unused,NA
+qVVt7nmIpbE,5,더불어민주당,민주당티비 [더불어민주당],party,2026-04-06,65,11,main,5.909090909090909,NA,unused,NA
+yMreEBEZDjM,5,더불어민주당,민주당티비 [더불어민주당],party,2026-05-26,65,12,main,5.909090909090909,NA,unused,NA
+GeOmSYFsmGE,5,더불어민주당,민주당티비 [더불어민주당],party,2026-05-22,65,13,main,5.909090909090909,NA,unused,NA
+NIZxkGb_aDk,5,더불어민주당,민주당티비 [더불어민주당],party,2026-05-30,65,14,main,5.909090909090909,NA,unused,NA
+y8h_LxxPtaQ,5,더불어민주당,민주당티비 [더불어민주당],party,2026-06-02,65,15,main,5.909090909090909,NA,unused,NA
+18t_leWdxIE,5,정의당,정의당 TV,party,2026-04-28,155,1,pilot,NA,1,pilot,NA
+z2S9e_PSGlU,5,정의당,정의당 TV,party,2026-05-07,155,2,pilot,NA,2,test,38.75
+rvoKNP1_rNs,5,정의당,정의당 TV,party,2026-05-13,155,3,pilot,NA,1,pilot,NA
+ESsN8ei8uGA,5,정의당,정의당 TV,party,2026-05-26,155,4,main,14.090909090909092,NA,test,38.75
+ow97tapfliw,5,정의당,정의당 TV,party,2026-05-13,155,5,main,14.090909090909092,NA,test,38.75
+AmiiUxjWRd8,5,정의당,정의당 TV,party,2026-05-04,155,6,main,14.090909090909092,NA,test,38.75
+Uob32I8gVBQ,5,정의당,정의당 TV,party,2026-04-14,155,7,main,14.090909090909092,NA,unused,NA
+x76HhL5PI4U,5,정의당,정의당 TV,party,2026-05-15,155,8,main,14.090909090909092,NA,unused,NA
+j2_Mv095Gxs,5,정의당,정의당 TV,party,2026-04-14,155,9,main,14.090909090909092,NA,unused,NA
+CNcUXh93Qi4,5,정의당,정의당 TV,party,2026-05-23,155,10,main,14.090909090909092,NA,unused,NA
+eESrNlIxPws,5,정의당,정의당 TV,party,2026-04-25,155,11,main,14.090909090909092,NA,unused,NA
+nllGwSNfL48,5,정의당,정의당 TV,party,2026-05-04,155,12,main,14.090909090909092,NA,unused,NA
+N7unBVUzy0A,5,정의당,정의당 TV,party,2026-04-21,155,13,main,14.090909090909092,NA,unused,NA
+c0kK7Uked_Y,5,정의당,정의당 TV,party,2026-04-08,155,14,main,14.090909090909092,NA,unused,NA
+zFc_9hlrNpg,5,조국혁신당,불싸조TV,party,2026-05-21,171,1,pilot,NA,1,pilot,NA
+HRxXspl3wgU,5,조국혁신당,불싸조TV,party,2026-05-27,171,2,pilot,NA,2,test,42.75
+fMKjOpjP9uw,5,조국혁신당,불싸조TV,party,2026-05-11,171,3,pilot,NA,1,pilot,NA
+PsVEsoBIA3c,5,조국혁신당,불싸조TV,party,2026-05-15,171,4,main,15.545454545454545,NA,test,42.75
+IWD0deV5fcI,5,조국혁신당,불싸조TV,party,2026-05-07,171,5,main,15.545454545454545,NA,test,42.75
+GEX-m6mgKb8,5,조국혁신당,불싸조TV,party,2026-04-17,171,6,main,15.545454545454545,NA,test,42.75
+r-ovteImFeY,5,조국혁신당,불싸조TV,party,2026-05-25,171,7,main,15.545454545454545,NA,unused,NA
+_zKvoVtwbyg,5,조국혁신당,불싸조TV,party,2026-05-28,171,8,main,15.545454545454545,NA,unused,NA
+dkaq5yqw8Ms,5,조국혁신당,불싸조TV,party,2026-05-14,171,9,main,15.545454545454545,NA,unused,NA
+8YIYGIp-bxA,5,조국혁신당,불싸조TV,party,2026-04-08,171,10,main,15.545454545454545,NA,unused,NA
+9xHxCfa7ERk,5,조국혁신당,불싸조TV,party,2026-04-09,171,12,main,15.545454545454545,NA,unused,NA
+kfO5snMQ0xw,5,조국혁신당,불싸조TV,party,2026-04-18,171,13,main,15.545454545454545,NA,unused,NA
+elkSFXhcR7c,5,조국혁신당,불싸조TV,party,2026-05-21,171,14,main,15.545454545454545,NA,unused,NA
+Iw1ZFiatT-s,5,조국혁신당,불싸조TV,party,2026-05-29,171,15,main,15.545454545454545,NA,unused,NA

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/*AI입력금지*)",
+      "Read(data/coding/test80/**)",
+      "Read(output/test80/test80_adjudication*)",
+      "Read(output/test80/test80_disagreements.md)",
+      "Read(output/test80/test80_unit_compare.csv)",
+      "Read(output/test80/test80_video_compare.csv)"
+    ]
+  }
+}

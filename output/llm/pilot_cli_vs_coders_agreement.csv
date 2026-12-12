@@ -1,0 +1,6 @@
+﻿label,agree_wonseok_awon,kappa_wonseok_awon,alpha_wonseok_awon,agree_llm_wonseok,kappa_llm_wonseok,alpha_llm_wonseok,agree_llm_awon,kappa_llm_awon,alpha_llm_awon,rate_wonseok,rate_awon,rate_llm,n_coders_agree,llm_matches_agreed
+has_P,0.9,0.706,0.71,0.867,0.444,0.433,0.833,0.38,0.357,0.8,0.767,0.933,27,0.889
+has_N,0.933,0.83,0.832,0.933,0.842,0.844,0.933,0.842,0.844,0.267,0.267,0.333,28,0.964
+has_D,0.867,0.423,0.433,0.867,0.423,0.433,1.0,1.0,1.0,0.133,0.133,0.133,26,1.0
+has_attack,0.833,0.648,0.653,0.833,0.648,0.653,0.933,0.861,0.863,0.367,0.4,0.4,25,0.96
+unclassified,1.0,1.0,1.0,0.967,0.0,-0.0,0.967,0.0,-0.0,0.033,0.033,0.0,30,0.967
