@@ -3,6 +3,8 @@
 #
 # 입력: data/shorts_all.csv (수집 목록 전체. 받아쓰기 여부와 상관없이 '올린 숏츠 수'를 셈)
 #       data/analysis_corpus.csv (구간별 분석 대상 수 확인용), R/periods.R
+#       공개판처럼 analysis_corpus.csv 가 없으면 이미 만든 output/volume/volume_final_period_n.csv 를 읽어 쓴다
+#       (이때 그 파일은 다시 쓰지 않음, 2026-12-12)
 # 규칙:
 #   - 2021-07-01 이후 (R/01과 같은 제외 기준), 주 = 월요일 시작, KST 게시일
 #   - 정당 채널은 전 기간, 후보 채널은 따로 쌓아 표시 (분석 표본에는 대선 구간 해당 후보만 들어감: in_sample())
@@ -40,15 +42,22 @@ write_excel_csv(weekly, "output/volume/volume_final_weekly.csv")
 # 구간별 수: 수집 전체 / 분석 표본(in_sample) / 분석 코퍼스(받아쓰기·OCR 붙은 것) ---------------
 raw_p <- raw |> mutate(period = assign_period(date),
                        sample = in_sample(actor_type, actor_name, period))
-corpus <- read_csv("data/analysis_corpus.csv", col_types = cols(.default = "c"), progress = FALSE) |>
-  mutate(period = assign_period(as.Date(date))) |>
-  filter(in_sample(actor_type, actor_name, period))
-period_n <- periods |>
-  select(period, label, start, end) |>
-  left_join(raw_p |> filter(!is.na(period)) |> count(period, name = "n_collected_all"), by = "period") |>
-  left_join(raw_p |> filter(sample) |> count(period, name = "n_sample_collected"), by = "period") |>
-  left_join(corpus |> count(period, name = "n_corpus"), by = "period")
-write_excel_csv(period_n, "output/volume/volume_final_period_n.csv")
+if (file.exists("data/analysis_corpus.csv")) {
+  corpus <- read_csv("data/analysis_corpus.csv", col_types = cols(.default = "c"), progress = FALSE) |>
+    mutate(period = assign_period(as.Date(date))) |>
+    filter(in_sample(actor_type, actor_name, period))
+  period_n <- periods |>
+    select(period, label, start, end) |>
+    left_join(raw_p |> filter(!is.na(period)) |> count(period, name = "n_collected_all"), by = "period") |>
+    left_join(raw_p |> filter(sample) |> count(period, name = "n_sample_collected"), by = "period") |>
+    left_join(corpus |> count(period, name = "n_corpus"), by = "period")
+  write_excel_csv(period_n, "output/volume/volume_final_period_n.csv")
+} else {
+  # 공개판: 원문 코퍼스가 없으므로 비공개 저장소에서 만든 구간별 수 표를 그대로 쓴다
+  message("data/analysis_corpus.csv 없음 → output/volume/volume_final_period_n.csv 를 읽어 씀 (다시 쓰지 않음)")
+  period_n <- read_csv("output/volume/volume_final_period_n.csv", show_col_types = FALSE,
+                       col_types = cols(period = "c", start = "D", end = "D"))
+}
 print(as.data.frame(period_n), row.names = FALSE)
 
 # 그림 -----------------------------------------------------------------------
